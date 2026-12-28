@@ -110,19 +110,39 @@ The assistant will be evaluated using:
 - 5 questions whose answers are absent from the document
 
 Metrics:
-- Answer accuracy
-- Average response time
-- Memory usage
-- Hallucination rate
+## Evaluation Results
 
-A before-and-after comparison will also be conducted.
+The AI assistant was evaluated using 25 questions.
+
+| Metric | Result |
+|---|---|
+| Total Questions | 25 |
+| Average Response Time | 16.13 seconds |
+| Average Python Memory Usage | 177.64 MB |
+| Accuracy | Pending verification |
+| Hallucination Rate | Pending verification |
+
+Note: Memory usage represents the Python process only,
+not the Ollama model.
 
 ## Limitations
 
-- Answer generation is not yet integrated with PDF retrieval.
-- Retrieval quality requires further evaluation.
-- Small language models may produce incomplete or incorrect answers.
-- Performance depends on available laptop resources.
+- ## Limitations
+
+- The assistant may fail to retrieve relevant information from the PDF.
+- Llama 3.2 1B may generate incomplete or inaccurate answers.
+- Some questions may receive "Answer not available" even when related information exists in the document.
+- Response time depends on laptop hardware and available memory.
+- The current memory measurement covers only the Python process, not Ollama.
+- Accuracy and hallucination rates are still under evaluation.
+
+## Future Improvements
+
+- Improve text chunking to avoid splitting words.
+- Optimize memory usage for laptops with 8 GB RAM.
+- Improve retrieval accuracy and reduce hallucinations.
+- Add a user-friendly Gradio interface.
+- Compare different retrieval settings to improve performance.
 
 ## AI Tools Disclosure
 
