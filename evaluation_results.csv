@@ -1,0 +1,132 @@
+Question,Category,AI Answer,Source Pages,Response Time (s),Python Memory (MB)
+What is Artificial Intelligence?,Easy,The answer is not available in the document.,92,10.36,217.87
+What is Machine Learning?,Easy,"According to the provided document context, Machine Learning is ""A subset of AI that involves creating models and algorithms that enable computers to learn and improve from data without being explicitly programmed.""","92, 95",7.74,219.5
+What is Data Science?,Easy,Page 94: The answer is not available in the document.,"94, 135",6.3,219.54
+What is supervised learning?,Easy,"According to the document, supervised learning is one of the course objectives, and it refers to the process of training a model to make predictions or classifications based on labeled or annotated data. This involves feeding the model with examples of input data (X) and corresponding outputs (y), and then adjusting the model's parameters to minimize the error between the predicted and actual outputs.","95, 136",11.17,219.58
+What is unsupervised learning?,Easy,"There is no specific mention of unsupervised learning in the provided document context. The document appears to focus on machine learning topics such as supervised, reinforcement, transfer learning, ranking, clustering, and dimensionality reduction. However, unsupervised learning is not explicitly mentioned.","95, 137",7.17,220.26
+What is a neural network?,Easy,The answer is not available in the document.,"142, 143",6.19,221.5
+What is data mining?,Easy,The answer is not available in the document.,"94, 135",5.56,221.55
+What is natural language processing?,Easy,The answer is not available in the document.,"130, 131",6.86,221.59
+What is deep learning?,Easy,Page 132: The answer is not available in the document.,"132, 133, 142",5.94,215.34
+What is computer vision?,Easy,"According to the provided document context, computer vision is a field that spans multiple disciplines and draws links to several traditional fields such as image processing, optics, probability, and statistics.",129,9.29,215.4
+How does supervised learning differ from unsupervised learning?,Hard,"Page 95: The course provides information on supervised learning, reinforced learning, and advanced techniques of machine learning. However, it does not explicitly answer the question of how supervised learning differs from unsupervised learning.
+
+Page 137: The provided textbook does not mention a clear distinction between supervised and unsupervised learning. It focuses on the concepts of machine learning, Bayesian machine learning, model selection, and text processing, but does not differentiate between supervised and unsupervised learning.
+
+The answer is not available in the document.","95, 137",14.73,215.6
+Explain the role of mathematics in AI and Data Science.,Hard,"There is no direct answer to the question as it is not clear what specific aspect of mathematics is being referred to. However, I can provide some information on the role of mathematics in AI and Data Science.
+
+Mathematics plays a crucial role in AI and Data Science as it provides the foundation for many AI algorithms and models. Some of the key areas where mathematics is used include:
+
+1. Probability and statistics: These are used to analyze and model complex systems, identify patterns, and make predictions.
+2. Linear algebra: This is used to represent and manipulate complex data, and to perform operations such as matrix multiplication and eigenvalue decomposition.
+3. Calculus: This is used to model and analyze complex systems, including those with non-linear relationships.
+4. Number theory: This is used to develop and analyze algorithms for tasks such as encryption and digital signatures.
+
+Some specific mathematical concepts that are commonly used in AI and Data Science include:
+
+1. Machine learning algorithms: These are based on statistical models, such as decision trees and support vector machines, which use mathematical techniques to classify and predict data.
+2. Neural networks: These are based on mathematical concepts such as activation functions and backpropagation, which are used to model complex relationships in data.
+3. Regression analysis: This is used to model the relationship between a dependent variable and one or more independent variables.
+4. Clustering analysis: This is used to group similar data points into clusters based on their characteristics.
+
+The question you provided seems to be more related to the application of mathematics in AI and Data Science rather than a specific topic. However, I would like to note that the answer provided on page 92 of the document is actually related to the topic of AI and Data Science, not mathematics.",92,40.79,215.66
+How are neural networks used in machine learning?,Hard,The answer is not available in the document.,"140, 142, 143",5.75,178.41
+What are the applications of AI in real-world problems?,Hard,The answer is not available in the document.,"92, 105",5.17,162.63
+How does data preprocessing affect machine learning?,Hard,"Page 94: The course objective states that the course will provide techniques and tools for data analysis of noisy, real-life data, which implies that data preprocessing is an essential step in the machine learning process.
+
+Page 105: The text explains that common problems in various fields are introduced, including data preprocessing steps, feature engineering, model building, and model evaluation techniques.
+
+Therefore, it can be concluded that data preprocessing is a crucial aspect of machine learning, and its effects on the process are significant.","94, 105, 106",13.29,162.79
+Explain the importance of probability in Data Science.,Hard,"There is no answer provided in the document. However, based on the context, I can provide an explanation of the importance of probability in Data Science.
+
+Probability is a fundamental concept in Data Science that plays a crucial role in analyzing and interpreting complex data. It helps Data Scientists to make informed decisions and predictions about future events based on past data. Here are some reasons why probability is important in Data Science:
+
+1. **Predictive Modeling**: Probability allows Data Scientists to build predictive models that can forecast future trends and behaviors. By analyzing data and applying probability concepts, they can identify patterns and relationships that can inform business decisions.
+
+2. **Risk Analysis**: Probability helps Data Scientists to assess risks and uncertainty in data-driven decision-making. By understanding the likelihood and potential impact of different outcomes, they can develop strategies to mitigate risks and maximize opportunities.
+
+3. **Data Quality and Validation**: Probability is essential in data quality and validation. By applying probability concepts to data cleaning, preprocessing, and validation, Data Scientists can ensure that their data is reliable and accurate.
+
+4. **Exploratory Data Analysis**: Probability is used extensively in exploratory data analysis (EDA) to identify trends, patterns, and relationships in data. By applying probability concepts to data visualization and statistical analysis, Data Scientists can gain insights into the data and inform further analysis.
+
+5. **Business Decision-Making**: Probability is used in business decision-making to inform strategic decisions and optimize resource allocation. By applying probability concepts to data-driven decision-making, Data Scientists can help businesses make more informed decisions and stay ahead of the competition.
+
+In summary, probability is a vital concept in Data Science that enables Data Scientists to analyze, interpret, and visualize complex data, make informed decisions, and drive business outcomes.","76, 77",42.45,131.74
+How does deep learning differ from traditional machine learning?,Hard,"Page 142: The answer is not available in the document.
+
+Note: The document provides an overview of various topics in deep learning, including CNNs, RNNs, LSTMs, GNNs, and text processing. It also lists the textbooks recommended for the course, including ""Dive into deep learning"" and ""Hands-On Machine Learning"". However, it does not provide a direct answer to the question of how deep learning differs from traditional machine learning.","132, 133, 142",16.42,133.68
+What are the limitations of Artificial Intelligence?,Hard,"Page 92: The limitations of Artificial Intelligence include:
+
+* **Narrow or Weak AI**: AI systems that are not general enough to perform any intellectual task, but rather good at a specific task, such as facial recognition or playing chess.
+* **Lack of Common Sense**: AI systems lack the common sense and real-world experience that humans take for granted.
+* **Limited Understanding of Human Experience**: AI systems do not truly understand human emotions, experiences, or nuances.
+* **Vulnerability to Data Quality Issues**: AI systems are only as good as the data they are trained on, and poor data quality can lead to poor performance.
+* **Bias in Data**: AI systems can learn biases from the data they are trained on, which can lead to unfair or discriminatory outcomes.
+* **Lack of Transparency**: AI systems can be difficult to understand and interpret, making it challenging to explain their decisions or actions.
+* **Security Risks**: AI systems can be vulnerable to security threats, such as hacking or data breaches.
+* **Difficulty in Handling Ambiguity**: AI systems can struggle with ambiguous or unclear input, leading to poor performance or incorrect outcomes.
+* **Lack of Generalization**: AI systems may not generalize well to new, unseen data, making them less effective in real-world applications.
+* **Dependence on Training Data**: AI systems are only as good as the data they are trained on, and if the training data is incomplete, biased, or poor-quality, the AI system will suffer.
+* **Lack of Human Judgment**: AI systems lack the human judgment and critical thinking skills that are essential for making complex decisions.
+
+These limitations highlight the importance of addressing the challenges and biases associated with AI systems, and developing more robust, transparent, and accountable AI solutions.",92,42.58,133.21
+How can AI be integrated into intelligent agents?,Hard,"Page 92 of the document mentions that AI can be integrated into intelligent agents by applying basic principles of AI such as problem solving, knowledge representation, and learning. This can be demonstrated by developing AI applications using MATLAB.
+
+However, the document does not provide a detailed explanation of how AI can be integrated into intelligent agents. But based on the context, it seems that AI can be integrated into intelligent agents through the following steps:
+
+1. **Knowledge Representation**: AI can be integrated into intelligent agents by representing knowledge and information in a structured and meaningful way, using techniques such as natural language processing (NLP) and knowledge representation systems.
+2. **Problem Solving**: AI can be integrated into intelligent agents by providing them with the ability to solve complex problems and make decisions based on data and inputs.
+3. **Learning**: AI can be integrated into intelligent agents by allowing them to learn from experience and improve their performance over time.
+
+Some specific techniques that can be used to integrate AI into intelligent agents include:
+
+* **Machine Learning**: Using machine learning algorithms such as supervised and unsupervised learning to enable intelligent agents to learn from data and improve their performance.
+* **Deep Learning**: Using deep learning techniques such as neural networks to enable intelligent agents to learn complex patterns and relationships in data.
+* **Rule-Based Systems**: Using rule-based systems to enable intelligent agents to make decisions based on pre-defined rules and knowledge.
+
+The document does not provide specific examples or details on how to integrate AI into intelligent agents, but it does mention that the course ""Investigate applications of AI techniques in intelligent agents, expert systems, artificial neural networks and other machine learning models"" (Page 92). This suggests that the course will cover various techniques and applications of AI in intelligent agents.","92, 106",47.23,129.59
+"Explain the relationship between AI, ML and Data Science.",Hard,"The relationship between Artificial Intelligence (AI), Machine Learning (ML), and Data Science is a complex one, and I'll try to break it down for you.
+
+**Artificial Intelligence (AI)**:
+AI is a broad field that deals with the creation of machines that can perform tasks that typically require human intelligence, such as:
+
+* Reasoning
+* Learning
+* Problem-solving
+* Perception
+
+AI involves the use of algorithms, statistical models, and machine learning techniques to enable machines to perform tasks autonomously.
+
+**Machine Learning (ML)**:
+ML is a subset of AI that focuses on developing algorithms that enable machines to learn from data without being explicitly programmed. ML involves the use of statistical models, neural networks, and other techniques to enable machines to improve their performance on a task over time.
+
+**Data Science**:
+Data Science is the intersection of Data Analysis, Machine Learning, and Business Intelligence. It involves the use of statistical models, machine learning algorithms, and data visualization techniques to extract insights and knowledge from data.
+
+**Relationship between AI, ML, and Data Science**:
+The relationship between AI, ML, and Data Science can be summarized as follows:
+
+* AI provides the foundation for ML by enabling machines to perform tasks that typically require human intelligence.
+* ML builds upon AI by enabling machines to learn from data and improve their performance over time.
+* Data Science combines AI, ML, and Data Analysis to extract insights and knowledge from data.
+
+In other words, AI enables ML, which enables Data Science, which in turn enables the extraction of insights and knowledge from data.
+
+In the context of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (AI&DS), AI, ML, and Data Science are all interconnected fields that are being taught together. The course objectives include:
+
+* Understanding the basic principles of AI
+* Investigating applications of AI techniques
+* Experimenting with a machine learning model
+* Applying models of machine learning
+* Understanding multivariate analysis
+* Determining important predictor variables in a regression analysis
+* Formulating hypotheses and performing a suitable hypothesis test
+* Applying resampling to address mixed data distributions and identifying biases from the datasets
+
+The question you asked can be answered by identifying the areas where AI, ML, and Data Science overlap and where they are being taught together in the course.","92, 94",55.25,130.95
+why people ignore each other?,Out-of-document,"The students are able to note that the natural acceptance (intention) is always for living in harmony, only competence is lacking!","67, 148",6.95,131.41
+Why young dsa won the big boss 20?,Out-of-document,"There is no mention of ""DSA"" or ""Big Boss"" in the provided document context. The document is about the 2021 Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) by AICTE.","1, 36, 104",11.7,132.0
+Who the world will end?,Out-of-document,There is no mention of who the world will end in the provided document context.,"36, 37, 70",6.8,129.97
+What is the weather in Faridabad today?,Out-of-document,"I don't have access to real-time information or specific weather data for locations beyond the information provided in the document. The document context only goes up to page 150, and I couldn't find any information about Faridabad in the provided text.","89, 90, 150",10.97,130.32
+Why modi doesn't resign?,Out-of-document,The answer is not available in the document.,109,6.71,130.87
