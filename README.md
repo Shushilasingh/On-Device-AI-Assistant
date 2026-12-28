@@ -109,7 +109,6 @@ The assistant will be evaluated using:
 - 10 difficult questions
 - 5 questions whose answers are absent from the document
 
-Metrics:
 ## Evaluation Results
 
 The AI assistant was evaluated using 25 questions.
@@ -122,9 +121,8 @@ The AI assistant was evaluated using 25 questions.
 | Accuracy | Pending verification |
 | Hallucination Rate | Pending verification |
 
-Note: Memory usage represents the Python process only,
+**Note:** Memory usage represents the Python process only,
 not the Ollama model.
-
 ## Limitations
 
 
