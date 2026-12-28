@@ -51,12 +51,6 @@ Completed:
 - Semantic retrieval with source page numbers
 - Local Ollama and Llama 3.2 1B setup
 
-In Progress:
-- Integrating FAISS retrieval with Ollama
-- Building the question-answering interface
-- Testing answer quality
-- Measuring response time and memory usage
-- Comparing retrieval configurations
 
 ## How the System Works
 
