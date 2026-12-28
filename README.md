@@ -127,7 +127,7 @@ not the Ollama model.
 
 ## Limitations
 
-- ## Limitations
+
 
 - The assistant may fail to retrieve relevant information from the PDF.
 - Llama 3.2 1B may generate incomplete or inaccurate answers.
